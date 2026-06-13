@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Devasthanam of India"
+version = "1.0.0"
+id = "artifacts/devasthanam"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21701
+
+[services.development]
+run = "pnpm --filter @workspace/devasthanam run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/devasthanam", "run", "build" ]
+publicDir = "artifacts/devasthanam/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21701"
+BASE_PATH = "/"

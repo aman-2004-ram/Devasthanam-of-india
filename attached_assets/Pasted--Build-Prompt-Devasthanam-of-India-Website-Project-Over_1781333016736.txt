@@ -1,0 +1,79 @@
+# Build Prompt: "Devasthanam of India" Website
+
+## Project Overview
+Build a complete, open-source informational website called **"Devasthanam of India."** This is a free, no-login temple information and travel resource designed to help new and curious travelers (adults) learn the real history, significance, and practical visiting details of temples across India. While the audience is adult travelers, the **UI/UX should feel warm, playful, and approachable** — like a friendly storybook guide — using big illustrations, rounded shapes, soft colors, and gentle animations, without being childish in tone or oversimplifying factual content. Think "Duolingo meets a heritage guidebook."
+
+There is **no login, no user accounts, and no personal data collection** of any kind. The site is purely informational and read-only for visitors.
+
+## Tech Stack
+- HTML5, CSS3, JavaScript (vanilla or lightweight framework — React is fine if it improves maintainability)
+- Tailwind CSS for styling
+- Static JSON files (or a simple local database/CMS) as the content source for temples — no user-facing backend or database required since there's no login
+- Fully static-site deployable (e.g., works on GitHub Pages, Netlify, Vercel)
+- Organize code in clean, well-commented folders (components, pages, data, assets, styles)
+
+## Visual & Brand Identity
+- **Color palette:** saffron orange, gold/amber, warm white/cream, light brown/terracotta accents
+- **Typography:** clean, rounded, highly legible fonts (e.g., a friendly sans-serif for body text, an elegant serif or display font for headings)
+- **Tone:** warm, welcoming, curious, and respectful — written for someone visiting India for the first time
+- **Visual style:** minimalist layout, generous whitespace, large rounded cards, soft shadows, subtle hover/scroll animations, gentle micro-interactions (e.g., icons that wiggle slightly on hover, smooth fade-ins on scroll)
+- **Dark mode and light mode toggle** with smooth transition
+- Include simple custom illustrations or icon sets (temple bells, diyas, lotus flowers, rangoli patterns, mandalas) as decorative UI elements throughout — these should reinforce the "friendly explorer" feel
+
+## Site Structure & Pages
+
+### 1. Home Page
+- Hero section with a large, beautiful temple image/illustration and the site name "Devasthanam of India"
+- A short, friendly welcome paragraph introducing India's spiritual and cultural heritage to first-time travelers
+- Prominent search bar to find temples by name, deity, or location/state
+- "Featured Temples" section as a horizontal scroll or grid of cards
+- Fun stats section (e.g., number of temples listed, states covered, average visitors) presented with animated counters
+- "How to use this guide" mini-section aimed at new travelers (e.g., what to expect, etiquette basics, quick tips)
+
+### 2. Temple Directory
+- Responsive grid of temple cards
+- Each card includes: temple image, name, state/city, short one-line description, primary deity, and a "View Details" button
+- Filter and sort options (by state, deity, popularity, or theme — e.g., ancient, coastal, mountain, cave temples)
+- Live search with instant filtering
+
+### 3. Temple Details Page
+- Image gallery (carousel/lightbox) with multiple photos
+- "The Story" section — accurate, well-researched history and mythology/legends associated with the temple, written in simple, engaging language
+- "Architecture & Design" section explaining the temple's style (e.g., Dravidian, Nagara, cave-cut) in beginner-friendly terms
+- Embedded Google Maps showing location, with an address and directions link
+- Practical visitor info: opening/closing timings, entry fees (if any), dress code, and accessibility notes
+- Festivals celebrated at the temple, with brief descriptions and approximate dates
+- "Traveler Tips & Etiquette" section — friendly do's and don'ts for visiting (e.g., footwear, photography rules, appropriate behavior)
+- "Nearby Attractions" suggestions (optional, can be static text)
+
+### 4. States Page
+- Grid/list of all Indian states and union territories as clickable cards
+- Each card shows the state name, a representative image/illustration, and the number of featured temples
+- Clicking a state filters the Temple Directory to show temples from that state
+
+### 5. About Page
+- Overview of Indian temple culture and why this project exists
+- Mission statement focused on helping travelers connect respectfully and meaningfully with India's spiritual heritage
+- Note that the project is open-source, free to use, requires no login, and welcomes community contributions (with a link placeholder to a GitHub repo)
+- Contact section (email/contact form — note: since there's no login/backend, use a simple mailto link or static contact info, or an optional third-party form service)
+
+## Functional Requirements
+- Fully responsive across mobile, tablet, and desktop
+- Smooth scrolling navigation and anchor links
+- Sticky/collapsible navbar with dark/light mode toggle
+- Search and filter functionality across temples and states
+- SEO-friendly structure: semantic HTML, meta tags, descriptive titles/alt text, sitemap.xml, and Open Graph tags for social sharing
+- Fast loading: optimized/lazy-loaded images, minimal JS bundle size
+- Accessibility: proper ARIA labels, keyboard navigation, sufficient color contrast (especially important given the playful palette)
+- Footer with site map links, open-source license info, and credits
+
+## Content Notes
+- Populate the site with at least 8–10 real, well-known temples (e.g., spanning multiple states) using accurate historical information — clearly written so a first-time traveler with no background can understand
+- Avoid sensationalism; present mythology and history respectfully and factually, distinguishing between historical record and legend/tradition where relevant
+- Keep all copy friendly, warm, and jargon-free, but never condescending
+
+## Deliverables
+- Complete, organized source code with clear folder structure (e.g., `/src`, `/components`, `/pages`, `/data`, `/assets`, `/styles`)
+- README.md explaining how to run, build, and contribute to the project (since it's open-source)
+- Sample temple data in a structured JSON (or similar) format so new temples can be added easily by future contributors without touching code
+- Clean, commented, modern code following current best practices

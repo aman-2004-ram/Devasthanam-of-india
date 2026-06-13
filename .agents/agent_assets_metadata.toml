@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "tdrx3GKfmPIkqPeyQ0pIL"
+uri = "file://artifacts/devasthanam/public/images/temples/brihadeeswarar.png"
+type = "image"
+title = "Brihadeeswarar Temple Dravidian illustration"
+
+[[generated]]
+id = "g-qruRJJiAW3ZjRYJH1M6"
+uri = "file://artifacts/devasthanam/public/images/temples/golden-temple.png"
+type = "image"
+title = "Golden Temple Amritsar illustration"
+
+[[generated]]
+id = "gLAYQyIa_Q3SDOGc5trHV"
+uri = "file://artifacts/devasthanam/public/images/temples/meenakshi.png"
+type = "image"
+title = "Meenakshi Amman Temple illustration"
+
+[[generated]]
+id = "npseBT7a6RvmGSSo0UBl4"
+uri = "file://artifacts/devasthanam/public/images/temples/konark.png"
+type = "image"
+title = "Konark Sun Temple illustration"
+
+[[generated]]
+id = "nWIvu5axDH5tesjtEGFhA"
+uri = "file://artifacts/devasthanam/public/images/temples/vaishno-devi.png"
+type = "image"
+title = "Vaishno Devi Cave Temple illustration"
+
+[[generated]]
+id = "mmEOzGZhQoalDASl47WAi"
+uri = "file://artifacts/devasthanam/public/images/temples/somnath.png"
+type = "image"
+title = "Somnath Temple Gujarat illustration"
+
+[[generated]]
+id = "rAjDH1cPKAxaXCGDmO8c3"
+uri = "file://artifacts/devasthanam/public/images/temples/kedarnath.png"
+type = "image"
+title = "Kedarnath Temple mountain illustration"
+
+[[generated]]
+id = "2-LIesC0aDPs4PVVVGJG5"
+uri = "file://artifacts/devasthanam/public/images/temples/jagannath.png"
+type = "image"
+title = "Jagannath Temple Puri illustration"
+
+[[generated]]
+id = "wnFfQOPaf4GQVHXErabA8"
+uri = "file://artifacts/devasthanam/public/images/temples/hampi.png"
+type = "image"
+title = "Hampi Virupaksha Temple illustration"
+
+[[generated]]
+id = "fojxI6vox8b_L_gs7wSIF"
+uri = "file://artifacts/devasthanam/public/images/temples/kashi.png"
+type = "image"
+title = "Kashi Vishwanath Temple illustration"
